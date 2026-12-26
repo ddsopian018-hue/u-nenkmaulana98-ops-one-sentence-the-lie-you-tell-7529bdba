@@ -4,7 +4,15 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/ddsopian018-hue/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/ddsopian018-hue/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
 
-Writes one sentence to entry.txt, no explanation: a bodily morning lie about jeans that almost fit, pinned to the countable detail of an 8:20 bus ride spent sitting very still.
+The 4% Cartographer: one sentence, no explanation, about the lie you tell
+yourself when your phone is dying and you claim the map is memorized.
+The hinge is a single picturable frame — a flooded junction, a shuttered
+noodle cart being fake-admired — instead of a generic slogan about denial.
+Countable anchors (4%, eleven minutes) make the self-deception measurable.
+The lie is stated in the teller's own optimistic voice, then quietly
+disproven inside the same sentence by a small physical cost: shoes filling.
+No second joke competes with that payoff, so the picture lands clean.
+Distinctive coined phrasing keeps it from colliding with obvious answers.
 
 ## Run it
 
